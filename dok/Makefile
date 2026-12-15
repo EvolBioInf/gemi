@@ -11,10 +11,6 @@ $(TEXT).pdf: $(TEXT).tex $(SRC1) $(SRC2)
 	latex $(TEXT)
 	latex $(TEXT)
 	dvipdf -dALLOWPSTRANSPARENCY $(TEXT)
-publish: $(TEXT).pdf
-	if [ -d /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/ ]; then \
-		cp $(TEXT).pdf /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/; \
-	fi
 %.tex: ../*/%.org $(TEXT).tex
 	bash ../skripte/org2nw $< | noweave -n -x > $@
 clean:

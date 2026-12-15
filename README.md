@@ -1,4 +1,4 @@
-# [gemi](https://owncloud.gwdg.de/index.php/s/RGjWfcsF5GKCHtO): Genomik zum Mitmachen
+# [gemi](https://evolbio.files.academiccloud.de/s/r5MRzEXYtfxmSqG): Genomik zum Mitmachen
 
 ## Autoren
 Beatriz Vieira Mourato und Bernhard Haubold
@@ -38,7 +38,7 @@ Jetzt kannst du in das Verzeichnis `spielplatz` wechseln
 cd spielplatz
 ```
 und dort mit [Genomik zum
-Mitmachen](https://owncloud.gwdg.de/index.php/s/RGjWfcsF5GKCHtO) loslegen.
+Mitmachen](https://evolbio.files.academiccloud.de/s/r5MRzEXYtfxmSqG) loslegen.
 
 ## Testen
 Wir haben `einrichten.sh` und `gemi` getestet auf unserer "minimalen unix box", [`mix`](https://hub.docker.com/r/haubold/mix).
