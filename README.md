@@ -1,4 +1,4 @@
-# [gemi](https://owncloud.gwdg.de/index.php/s/RGjWfcsF5GKCHtO): Genomik zum Mitmachen
+# [gemi](https://evolbio.files.academiccloud.de/s/xyYTdNSEANE2STg): Genomik zum Mitmachen
 
 ## Autoren
 Beatriz Vieira Mourato und Bernhard Haubold
