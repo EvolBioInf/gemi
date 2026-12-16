@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # [gemi](https://evolbio.files.academiccloud.de/s/xyYTdNSEANE2STg): Genomik zum Mitmachen
 
 ## Autoren
